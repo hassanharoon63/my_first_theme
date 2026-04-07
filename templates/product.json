@@ -44,11 +44,18 @@
           "type": "quantity_selector",
           "settings": {}
         },
+        "kinect_hassan_pdp_widget_9RnjwG": {
+          "type": "shopify://apps/kinect-hassan/blocks/pdp-widget/019d4f03-52fc-70d9-b357-cd6732fa8f3c",
+          "settings": {
+            "primary_color": "#000000"
+          }
+        },
         "auctura_auction_product_mkiwyx": {
           "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
           "settings": {
             "show_heading": true,
-            "heading_text": "Auction"
+            "heading_text": "Auction",
+            "hide_buy_buttons": true
           }
         },
         "buy_buttons": {
@@ -111,6 +118,7 @@
         "price",
         "variant_picker",
         "quantity_selector",
+        "kinect_hassan_pdp_widget_9RnjwG",
         "auctura_auction_product_mkiwyx",
         "buy_buttons",
         "description",

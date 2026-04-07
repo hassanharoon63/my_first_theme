@@ -52,6 +52,7 @@
         },
         "auctura_auction_product_mkiwyx": {
           "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
+          "disabled": true,
           "settings": {
             "show_heading": true,
             "heading_text": "Auction",

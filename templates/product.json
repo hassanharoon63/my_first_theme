@@ -34,6 +34,14 @@
           "type": "price",
           "settings": {}
         },
+        "auctura_auction_product_KfrPqG": {
+          "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
+          "settings": {
+            "show_heading": true,
+            "heading_text": "Auction",
+            "hide_buy_buttons": true
+          }
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
@@ -43,12 +51,6 @@
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
-        },
-        "kinect_hassan_pdp_widget_9RnjwG": {
-          "type": "shopify://apps/kinect-hassan/blocks/pdp-widget/019d4f03-52fc-70d9-b357-cd6732fa8f3c",
-          "settings": {
-            "primary_color": "#b8724a"
-          }
         },
         "auctura_auction_product_mkiwyx": {
           "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
@@ -117,9 +119,9 @@
         "title",
         "caption",
         "price",
+        "auctura_auction_product_KfrPqG",
         "variant_picker",
         "quantity_selector",
-        "kinect_hassan_pdp_widget_9RnjwG",
         "auctura_auction_product_mkiwyx",
         "buy_buttons",
         "description",
@@ -237,20 +239,6 @@
     },
     "1772486339d216a22b": {
       "type": "apps",
-      "blocks": {
-        "judge_me_reviews_review_widget_ng4wBw": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "review_data": "sample_data",
-            "max_width": 1200,
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_review_widget_ng4wBw"
-      ],
       "settings": {
         "include_margins": true
       }

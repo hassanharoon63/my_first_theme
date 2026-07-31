@@ -234,19 +234,6 @@
     },
     "1785503835037aafb6": {
       "type": "apps",
-      "blocks": {
-        "auctura_auction_product_qMkF9E": {
-          "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
-          "settings": {
-            "show_heading": true,
-            "heading_text": "Auction",
-            "hide_buy_buttons": true
-          }
-        }
-      },
-      "block_order": [
-        "auctura_auction_product_qMkF9E"
-      ],
       "settings": {
         "include_margins": true
       }

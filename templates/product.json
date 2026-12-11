@@ -34,6 +34,12 @@
           "type": "price",
           "settings": {}
         },
+        "sizeup_easy_size_embed_eJgGRH": {
+          "type": "shopify://apps/sizeup/blocks/easy-size-embed/01a26496-3f22-7b98-8727-d478757e81e5",
+          "settings": {
+            "button_text": "Size Chart"
+          }
+        },
         "auctura_auction_product_KfrPqG": {
           "type": "shopify://apps/auctura/blocks/auction_product/019cda43-5e99-7b81-9665-1a61c06a1e0c",
           "settings": {
@@ -119,6 +125,7 @@
         "title",
         "caption",
         "price",
+        "sizeup_easy_size_embed_eJgGRH",
         "auctura_auction_product_KfrPqG",
         "variant_picker",
         "quantity_selector",
